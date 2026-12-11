@@ -1,0 +1,5 @@
+name: "social_intel"
+title: "Social Intel Search"
+description: "Sweep X, Instagram, Threads, Facebook, YouTube, TikTok, Xiaohongshu and Douyin for a research topic, compare angles across sources, dedupe, and deliver a chat summary plus a report file."
+category: "Work and knowledge"
+include_in_prompt: false
